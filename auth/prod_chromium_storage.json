@@ -1,0 +1,431 @@
+{
+
+  "cookies": [
+    {
+      "name": "geo",
+      "value": "IN,MH,PUNE,18.53,73.87,18209",
+      "domain": "www.hotstar.com",
+      "path": "/api/internal/bff/v2/pages/1/spaces/1/widgets",
+      "expires": 1764089962.438562,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+
+
+    {
+      "name": "geo",
+      "value": "IN,MH,PUNE,18.53,73.87,18209",
+      "domain": "www.hotstar.com",
+      "path": "/in/onboarding/login",
+      "expires": 1764089960.929359,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+
+    {
+      "name": "geo",
+      "value": "IN,MH,PUNE,18.53,73.87,18209",
+      "domain": "www.hotstar.com",
+      "path": "/api/internal/bff/v2",
+      "expires": 1764089961.227105,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+
+    {
+      "name": "geo",
+      "value": "IN,MH,PUNE,18.53,73.87,18209",
+      "domain": "www.hotstar.com",
+      "path": "/api/internal",
+      "expires": 1764089961.713916,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+
+    {
+      "name": "sessionUserUP",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBJZCI6IiIsImF1ZCI6InVtX2FjY2VzcyIsImV4cCI6MTc2NDE3NjI5NywiaWF0IjoxNzY0MDg5ODk3LCJpc3MiOiJUUyIsImp0aSI6IjVjNDc2OTUxM2E1MDQxNmM4NGNjMDg2ODAzMWJhMzA3Iiwic3ViIjoie1wiaElkXCI6XCJkMmM0OGM0NDZlZDc0YmQyOWUyYzU4ZjQyM2ZjNjg0NFwiLFwicElkXCI6XCI3ZTc0YjQxNWE0MjE0YjMzYTgwYzU4Njc0ZDk2ZWQwY1wiLFwiZHdIaWRcIjpcIjg3MGNjMzQ4NGIwYjc4ZGQwZWIwZDhjN2U5NzU3MDljOWI5NTAwZWE5Y2ZkNDgyZTI2MmEzMjA5ZDBjNThmZTRcIixcImR3UGlkXCI6XCJiMDIyYjIzMjI1Yzc4ZGQzZjBhZGIxMTE0NjRjZTdhYzVlY2IwMDhmZjUwYzQ5ODY4NTM5NzYxYjhiMDE0ZTI1XCIsXCJvbGRIaWRcIjpcImQyYzQ4YzQ0NmVkNzRiZDI5ZTJjNThmNDIzZmM2ODQ0XCIsXCJvbGRQaWRcIjpcIjdlNzRiNDE1YTQyMTRiMzNhODBjNTg2NzRkOTZlZDBjXCIsXCJpc1BpaVVzZXJNaWdyYXRlZFwiOmZhbHNlLFwibmFtZVwiOlwiWW91XCIsXCJpcFwiOlwiNDkuMjA3LjE2My4yNDdcIixcImNvdW50cnlDb2RlXCI6XCJpblwiLFwiY3VzdG9tZXJUeXBlXCI6XCJudVwiLFwidHlwZVwiOlwiZ3Vlc3RcIixcImlzRW1haWxWZXJpZmllZFwiOmZhbHNlLFwiaXNQaG9uZVZlcmlmaWVkXCI6ZmFsc2UsXCJkZXZpY2VJZFwiOlwiMWM1NjQ3LTk0MDBlZS03N2NiMGEtOWIyOTdcIixcInByb2ZpbGVcIjpcIkFEVUxUXCIsXCJ2ZXJzaW9uXCI6XCJ2MlwiLFwic3Vic2NyaXB0aW9uc1wiOntcImluXCI6e319LFwiaXNzdWVkQXRcIjoxNzY0MDg5ODk3NTA3LFwiZHBpZFwiOlwiN2U3NGI0MTVhNDIxNGIzM2E4MGM1ODY3NGQ5NmVkMGNcIixcInN0XCI6MSxcImRhdGFcIjpcIkNnUUlBQklBQ2dRSUFEb0FDZ1FJQUNvQUNnd0lBQ0lJa0FHWHhNN2Zxek1LQkFnQVFnQUtCQWdBTWdBPVwifSIsInZlcnNpb24iOiIxXzAifQ.xXz-sqBZxj5s1rew_3nYL12RfWIjdJpv7tN6ywUwFe8",
+      "domain": "www.hotstar.com",
+      "path": "/in",
+      "expires": 1764176302.43859,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+
+
+    {
+      "name": "seo-referrer",
+      "value": "",
+      "domain": ".www.hotstar.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+
+
+    {
+      "name": "SELECTED__LANGUAGE",
+      "value": "eng",
+      "domain": "www.hotstar.com",
+      "path": "/",
+      "expires": 1798649901.056615,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+
+    {
+      "name": "deviceId",
+      "value": "1c5647-9400ee-77cb0a-9b297",
+      "domain": "www.hotstar.com",
+      "path": "/",
+      "expires": 1798649910.792184,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    
+    {
+      "name": "loc",
+      "value": "EKnAl8kGKAMijQJyITWWvIg6NeWgb8pTJqdJKuYjjXUO2g9SO%2B1vQ0hM%2BvAHKsjkP9lBqDxK6aQ9eTnwULOXlmKSpwaEL2gGaXSvZZjemLUaQKP47nrk%2FX%2BwWseluDnlLWWgyLdHLqJmCQn1uTKXI5XU5QEaSZLIVLDZMGBdyFWxYBnclXpN1t8QOnJsFRR1YPlEs%2BTQqCdvJtacuzm0t%2FIMCN%2BGoL%2FK7V7dEtU9vdE74DayzTB7pd4N1623E2%2BCbuEjX7UONv5xv1Zctv%2FjUPlReN493rybVE8zneRSFSJhy3VaRxTNb%2Fs1tMN9EhJ%2FQ1yzI5gPCHASHYYsH3TIQe5Ff2VFDvtDT0bCLZ0fGa4BCbgcbmOxlA%3D%3D",
+      "domain": "www.hotstar.com",
+      "path": "/",
+      "expires": 1798649901.266392,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "x-hs-setproxystate-ud",
+      "value": "loc",
+      "domain": "www.hotstar.com",
+      "path": "/",
+      "expires": 1798649901.26685,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "userUP",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBJZCI6IiIsImF1ZCI6InVtX2FjY2VzcyIsImV4cCI6MTc2NDE3NjI5NywiaWF0IjoxNzY0MDg5ODk3LCJpc3MiOiJUUyIsImp0aSI6IjVjNDc2OTUxM2E1MDQxNmM4NGNjMDg2ODAzMWJhMzA3Iiwic3ViIjoie1wiaElkXCI6XCJkMmM0OGM0NDZlZDc0YmQyOWUyYzU4ZjQyM2ZjNjg0NFwiLFwicElkXCI6XCI3ZTc0YjQxNWE0MjE0YjMzYTgwYzU4Njc0ZDk2ZWQwY1wiLFwiZHdIaWRcIjpcIjg3MGNjMzQ4NGIwYjc4ZGQwZWIwZDhjN2U5NzU3MDljOWI5NTAwZWE5Y2ZkNDgyZTI2MmEzMjA5ZDBjNThmZTRcIixcImR3UGlkXCI6XCJiMDIyYjIzMjI1Yzc4ZGQzZjBhZGIxMTE0NjRjZTdhYzVlY2IwMDhmZjUwYzQ5ODY4NTM5NzYxYjhiMDE0ZTI1XCIsXCJvbGRIaWRcIjpcImQyYzQ4YzQ0NmVkNzRiZDI5ZTJjNThmNDIzZmM2ODQ0XCIsXCJvbGRQaWRcIjpcIjdlNzRiNDE1YTQyMTRiMzNhODBjNTg2NzRkOTZlZDBjXCIsXCJpc1BpaVVzZXJNaWdyYXRlZFwiOmZhbHNlLFwibmFtZVwiOlwiWW91XCIsXCJpcFwiOlwiNDkuMjA3LjE2My4yNDdcIixcImNvdW50cnlDb2RlXCI6XCJpblwiLFwiY3VzdG9tZXJUeXBlXCI6XCJudVwiLFwidHlwZVwiOlwiZ3Vlc3RcIixcImlzRW1haWxWZXJpZmllZFwiOmZhbHNlLFwiaXNQaG9uZVZlcmlmaWVkXCI6ZmFsc2UsXCJkZXZpY2VJZFwiOlwiMWM1NjQ3LTk0MDBlZS03N2NiMGEtOWIyOTdcIixcInByb2ZpbGVcIjpcIkFEVUxUXCIsXCJ2ZXJzaW9uXCI6XCJ2MlwiLFwic3Vic2NyaXB0aW9uc1wiOntcImluXCI6e319LFwiaXNzdWVkQXRcIjoxNzY0MDg5ODk3NTA3LFwiZHBpZFwiOlwiN2U3NGI0MTVhNDIxNGIzM2E4MGM1ODY3NGQ5NmVkMGNcIixcInN0XCI6MSxcImRhdGFcIjpcIkNnUUlBQklBQ2dRSUFEb0FDZ1FJQUNvQUNnd0lBQ0lJa0FHWHhNN2Zxek1LQkFnQVFnQUtCQWdBTWdBPVwifSIsInZlcnNpb24iOiIxXzAifQ.xXz-sqBZxj5s1rew_3nYL12RfWIjdJpv7tN6ywUwFe8",
+      "domain": "www.hotstar.com",
+      "path": "/",
+      "expires": 1795625897,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "userHID",
+      "value": "d2c48c446ed74bd29e2c58f423fc6844",
+      "domain": "www.hotstar.com",
+      "path": "/",
+      "expires": 1795625897,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "userPID",
+      "value": "7e74b415a4214b33a80c58674d96ed0c",
+      "domain": "www.hotstar.com",
+      "path": "/",
+      "expires": 1795625897,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_gcl_au",
+      "value": "1.1.2106737076.1764089898",
+      "domain": ".hotstar.com",
+      "path": "/",
+      "expires": 1771865898,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gid",
+      "value": "GA1.2.704479235.1764089899",
+      "domain": ".hotstar.com",
+      "path": "/",
+      "expires": 1764176301,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gat_UA-53733575-1",
+      "value": "1",
+      "domain": ".hotstar.com",
+      "path": "/",
+      "expires": 1764089958,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "personalization_id",
+      "value": "\"v1_HuxlcvPXI3EAHrMqkv1RMg==\"",
+      "domain": ".twitter.com",
+      "path": "/",
+      "expires": 1798649898.826069,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "muc_ads",
+      "value": "cb39b24e-1ee8-4b85-aaf3-b80d2236d707",
+      "domain": ".t.co",
+      "path": "/",
+      "expires": 1798649898.828695,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_fbp",
+      "value": "fb.1.1764089899162.418265725124682995",
+      "domain": ".hotstar.com",
+      "path": "/",
+      "expires": 1771865910,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "MUID",
+      "value": "14714FD23AAE69FC3D1C597D3B1C68FE",
+      "domain": ".bing.com",
+      "path": "/",
+      "expires": 1797785899.551414,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".bat.bing.com",
+      "path": "/",
+      "expires": 1764694699.551521,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "appLaunchCounter",
+      "value": "2",
+      "domain": "www.hotstar.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_QV5FD29XJC",
+      "value": "GS2.1.s1764089898$o1$g1$t1764089901$j57$l0$h0",
+      "domain": ".hotstar.com",
+      "path": "/",
+      "expires": 1798649901.541288,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_2PV8LWETCX",
+      "value": "GS2.1.s1764089899$o1$g1$t1764089901$j58$l0$h0",
+      "domain": ".hotstar.com",
+      "path": "/",
+      "expires": 1798649901.642411,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.2.514258248.1764089899",
+      "domain": ".hotstar.com",
+      "path": "/",
+      "expires": 1798649901.678285,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_uetsid",
+      "value": "f1916f10ca1f11f0b37c475cc5605354",
+      "domain": ".hotstar.com",
+      "path": "/",
+      "expires": 1764176301,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_uetvid",
+      "value": "f191a5d0ca1f11f097c65775f15fa70b",
+      "domain": ".hotstar.com",
+      "path": "/",
+      "expires": 1797785901,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_VJTFGHZ5NH",
+      "value": "GS2.2.s1764089899$o1$g1$t1764089901$j58$l0$h0",
+      "domain": ".hotstar.com",
+      "path": "/",
+      "expires": 1798649901.840575,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "IDE",
+      "value": "AHWqTUmqJc4y1x-GEAAVSgeHB8SaakpOD8AI_ktxt-euoKWnQRzqis1-4GDRfRHX8cs",
+      "domain": ".doubleclick.net",
+      "path": "/",
+      "expires": 1798649901.923995,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga_EPJ8DYH89Z",
+      "value": "GS2.1.s1764089898$o1$g1$t1764089902$j56$l0$h0",
+      "domain": ".hotstar.com",
+      "path": "/",
+      "expires": 1798649902.291442,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AK_SERVER_TIME",
+      "value": "1764089902",
+      "domain": "www.hotstar.com",
+      "path": "/",
+      "expires": 1764089942.43847,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "userCountryCode",
+      "value": "in",
+      "domain": "www.hotstar.com",
+      "path": "/",
+      "expires": 1795625902,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://www.hotstar.com",
+      "localStorage": [
+        {
+          "name": "x-hs-setproxystate",
+          "value": "{\"value\":\"SEGMENT,AB,ULP,LOCATION,COHORT\"}"
+        },
+        {
+          "name": "SEGMENT",
+          "value": "{\"value\":\"CICjBRCtwJfJBiKDAQoiU1NBSTo6QV9VOkRfTkE6R19VOlNfTUg6TV9QVU46Tl9OQRIZCgJJThCGixkaAk1IIgtWSU1BTl9OQUdBUhpAQ09VTlRSWV9JTixTVEFURV9NSCxDSVRZX1ZJTUFOX05BR0FSLFBJTl80MTEwMTQsRE4wMyxQSFQsUl9NMjUzNCAB\"}"
+        },
+        {
+          "name": "_uetvid_exp",
+          "value": "Sun, 20 Dec 2026 16:58:21 GMT"
+        },
+        {
+          "name": "topicsLastReferenceTime",
+          "value": "1764089910776"
+        },
+        {
+          "name": "hsx-cw-parent-children-map",
+          "value": "{}"
+        },
+        {
+          "name": "_watch_cached_capabilities",
+          "value": "{\"value\":{\"clientCapabilities\":{\"ads\":[\"non_ssai\"],\"audio_channel\":[\"stereo\"],\"container\":[\"fmp4\",\"fmp4br\",\"ts\"],\"dvr\":[\"short\"],\"dynamic_range\":[\"sdr\"],\"encryption\":[\"plain\"],\"ladder\":[\"web\",\"tv\",\"phone\"],\"package\":[\"dash\",\"hls\"],\"resolution\":[\"sd\",\"hd\",\"fhd\"],\"video_codec\":[\"h264\"],\"video_codec_non_secure\":[\"h264\"]},\"drmParameters\":{\"hdcp_version\":[\"HDCP_V2_2\"],\"widevine_security_level\":[],\"playready_security_level\":[]}}}"
+        },
+        {
+          "name": "WebBridgeID",
+          "value": "{\"value\":\"db1f3f4e-6e20-4359-a1f5-61188da49208\"}"
+        },
+        {
+          "name": "_gcl_ls",
+          "value": "{\"schema\":\"gcl\",\"version\":1,\"gcl_ctr\":{\"value\":{\"value\":0,\"timeouts\":0,\"creationTimeMs\":1764089897975},\"expires\":1771865897975}}"
+        },
+        {
+          "name": "hsx-cw-cache-response",
+          "value": "{}"
+        },
+        {
+          "name": "_uetsid",
+          "value": "f1916f10ca1f11f0b37c475cc5605354"
+        },
+        {
+          "name": "x-hs-proxystate",
+          "value": "{\"value\":\"SEGMENT=CICjBRCtwJfJBiKDAQoiU1NBSTo6QV9VOkRfTkE6R19VOlNfTUg6TV9QVU46Tl9OQRIZCgJJThCGixkaAk1IIgtWSU1BTl9OQUdBUhpAQ09VTlRSWV9JTixTVEFURV9NSCxDSVRZX1ZJTUFOX05BR0FSLFBJTl80MTEwMTQsRE4wMyxQSFQsUl9NMjUzNCAB,AB=CICjBRCtwJfJBiIA,ULP=CICjBRCtwJfJBiLRAQgBEswBCgIKAAoECgIIAgqlAQoHCAEVAAAAQBIKCgNoaW4liesvPxIKCgNtYXIlDJVIPhIKCgNlbmclqf6WPRIKCgN0YW0lxh5APBIKCgN0ZWwln+onPBIKCgNrYW4lm3oOPBIKCgNtYWwlfoMJPBIKCgNiZW4lkoWHOxIKCgN0Y3klyxFVNhIKCgN1cmQlblLZMRIKCgNhc20lblLZMRIKCgNuZXAlblLZMRIKCgNoYXIlblLZMQoLCgIIAxIFCgNoaW4KCwoCCAQSBQoDaGlu,LOCATION=EK3Al8kGIhxCGjAxS0FYWjc4SkU3VE1FUFRSNTMzMTIzMjJS,COHORT=CICjBRCtwJfJBiIuCggIARIECAEQAQoICAISBAgBEAESGAgDEhQKCAgBEgQIARABCggIAxIECAEQAw==\"}"
+        },
+        {
+          "name": "AB",
+          "value": "{\"value\":\"CICjBRCtwJfJBiIA\"}"
+        },
+        {
+          "name": "loginState",
+          "value": "{\"value\":\"GUEST\"}"
+        },
+        {
+          "name": "lastExternalReferrerTime",
+          "value": "1764089901732"
+        },
+        {
+          "name": "hsx-cw-cache-progress",
+          "value": "{}"
+        },
+        {
+          "name": "eventQueue",
+          "value": "{\"value\":{}}"
+        },
+        {
+          "name": "_uetsid_exp",
+          "value": "Wed, 26 Nov 2025 16:58:21 GMT"
+        },
+        {
+          "name": "_uetvid",
+          "value": "f191a5d0ca1f11f097c65775f15fa70b"
+        },
+        {
+          "name": "lastExternalReferrer",
+          "value": "empty"
+        },
+        {
+          "name": "LOCATION",
+          "value": "{\"value\":\"EK3Al8kGIhxCGjAxS0FYWjc4SkU3VE1FUFRSNTMzMTIzMjJS\"}"
+        },
+        {
+          "name": "ULP",
+          "value": "{\"value\":\"CICjBRCtwJfJBiLRAQgBEswBCgIKAAoECgIIAgqlAQoHCAEVAAAAQBIKCgNoaW4liesvPxIKCgNtYXIlDJVIPhIKCgNlbmclqf6WPRIKCgN0YW0lxh5APBIKCgN0ZWwln+onPBIKCgNrYW4lm3oOPBIKCgNtYWwlfoMJPBIKCgNiZW4lkoWHOxIKCgN0Y3klyxFVNhIKCgN1cmQlblLZMRIKCgNhc20lblLZMRIKCgNuZXAlblLZMRIKCgNoYXIlblLZMQoLCgIIAxIFCgNoaW4KCwoCCAQSBQoDaGlu\"}"
+        },
+        {
+          "name": "COHORT",
+          "value": "{\"value\":\"CICjBRCtwJfJBiIuCggIARIECAEQAQoICAISBAgBEAESGAgDEhQKCAgBEgQIARABCggIAxIECAEQAw==\"}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "github_copilot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cucumber-js --require-module ts-node/register --require hooks/hooks.ts --require step-definitions/*.ts",
+    "test:smoke": "npx cucumber-js --require-module ts-node/register --require hooks/hooks.ts --require step-definitions/*.ts --tags @smoke",
+    "test:login": "npx cucumber-js --require-module ts-node/register --require hooks/hooks.ts --require step-definitions/*.ts --tags @login"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.2.0",
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.1",
+    "playwright": "^1.56.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
